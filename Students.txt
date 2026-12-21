@@ -1,0 +1,3 @@
+1,Narendra,IT,23,Guntur
+2,Mallikarjuna Rao,IT,23,Palnadu
+3,Hemanth Kumar,IT,22,Guntur
